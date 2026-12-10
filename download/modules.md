@@ -108,12 +108,6 @@ A tab which shows all the cousins of an individual.
 
 ----------
 
-### Cronjob - by bschwede - `2.2` - [website](https://github.com/bschwede/wt-cronjob)
-
-A cron job scheduler service for webtrees
-
-----------
-
 ### Custom CSS - by makitso - `2.0` - `2.2` - [website](https://github.com/makitso/custom-css) - [demo](https://skatekey.net)
 
 Global modifications to all themes, to provide a more compact display and allowing more
@@ -164,18 +158,6 @@ Adds a configurable Enhanced Hourglass home-page chart block, with separate ance
 
 ----------
 
-### Enhanced Family Book Chart  - by elysch - `2.0` - `2.1` - `2.2` - [website](https://github.com/elysch/webtrees-mitalteli-chart-family-book/)
-
-A chart of an individual’s ancestors and descendants, as a family book (enhanced with marriages, images, and more).
-
-----------
-
-### Extend User Menu - by Joppla - `2.2` - [website](https://codeberg.org/Joppla/Webtrees-ExtendUserMenu)
-
-Adds custom dropdown menus to the user menu in the header. The administrator manages the menus and links in the control panel. Only http:// and https:// links are allowed, and a Dutch translation is included.
-
-----------
-
 ### Extended Import/Export - by Jefferson49 - `2.1` - `2.2` - [website](https://github.com/Jefferson49/ExtendedImportExport)
 
 Advanced GEDCOM import, export, and filter operations. A set of pre-configured GECCOM filters is provided, which support GEDCOM 7 conversion as well as a variety of other GEDCOM filtering operations. The GEDCOM filters can be triggered remotely as well as by the user in specific import/export/conversion/datafix views. The module also supports remote downloads/uploads of GEDCOM files via URL requests.
@@ -191,12 +173,6 @@ This module creates an additional tab in the Individual view, which lists the me
 ### Faces - by UksusoFF - `1.7` - `2.2` - [website](https://github.com/UksusoFF/webtrees-faces)
 
 Tag faces on photos.
-
-----------
-
-### Family Health History - by Andreas Scharf - `2.2` - [website](https://github.com/Schoaf/webtrees-family-health)
-
-Record illnesses in your family tree and sum them up for the doctor: "Any cases of this in your family?" Each member sees only the illnesses of their own blood relatives (and of their children under 18), by category with relationship, genetic degree, ICD-10 code and age at diagnosis; early onset is marked. Illnesses are standard GEDCOM facts (`1 FACT` with `2 TYPE Illness`, confidential), the cause of death counts too. Record them from "Add a fact" on an individual's page. With a print view for the doctor – and works especially well with the webtrees-mobile app.
 
 ----------
 
@@ -373,12 +349,6 @@ Provides detailed statistics and visualizations of changes made to your genealog
 
 ----------
 
-### Install as an app (PWA) - by Larry Bislew - `2.2` - [website](https://github.com/bislewl/webtrees-pwa)
-
-Lets visitors install your webtrees site as an app on their phone, tablet or computer, with its own icon and no browser address bar. It fixes the web app manifest for sites in a sub-folder (start page, scope, 192/512 px and maskable icons), adds a small service worker that shows a friendly offline page, and an optional "Install this site as an app" footer link. For privacy, pages about people are never cached on the device; only public styles, scripts and icons are.
-
-----------
-
 ### Interactive Tree XT (XTV) - by H&Hwt - `2.0` - `2.2` - [website](https://github.com/huhwt/huhwt-xtv)
 
 This module may replace the Interactive Tree of the Webtrees core. Resolution depth, implex handling and separated display of multiple relationships are set via form actions. Sub-trees and family branches can be selectively hidden and shown in the view. The addition of families/individuals not yet contained in the view can be triggered both explicitly and globally. There are statistics on the persons shown in the view. There may be an overview of the persons shown in the view, which can be used to jump to these persons. A PageMap allows navigation through the entire view. The current view can be downloaded as a PNG. The families/individuals in the current view may be transferred to CCE.
@@ -457,6 +427,44 @@ Add more menu items to the main menu.
 ### Meta search - by Hartenthaler - `2.2` - [website](https://github.com/hartenthaler/hh_metasearch)
 
 An XML endpoint for the CompGen ‘meta-search’ is provided at meta.genealogy.net. It supports searches by surname and place name, as well as filtering by GOV-ID and by modification date.
+
+----------
+
+### ⛮ (Mitalteli) Enhanced Family Book Chart  - by elysch - `2.0` - `2.1` - `2.2` - `2.3` - [website](https://github.com/elysch/webtrees-mitalteli-chart-family-book/)
+
+A chart of an individual’s ancestors and descendants, as a family book (enhanced with marriages, images, and more).
+
+----------
+
+### ⛮ (Mitalteli) Event Reminders - by elysch - `2.0` - `2.1` - `2.2` - `2.3` - [website](https://github.com/elysch/webtrees-mitalteli-reminders/)
+
+A module that emails family members a personalised digest of **upcoming events** among their relatives (birthdays and, optionally, wedding anniversaries), and adds a relationship-aware panel to every individual's page.
+
+This is a fork from https://github.com/jbh4x82/wt_reminders
+
+Requires PHP 7.4+
+
+----------
+
+### ⛮ (Mitalteli) Miscelaneous features - by elysch - `2.1` - `2.2` - `2.3` - [website](https://github.com/elysch/webtrees-mitalteli-misc-features)
+
+A module that adds several enhancements, packaged as a drop-in module so no core files need to be patched.
+  1. UID/UUID references in markdown → hyperlinks (🛑⚠️ Critical Performance Warning (Scalability Limits) **Severe Slowdowns on Large Trees (UID / _UID Searches)**. I suggest to review the README file)
+  2. Improved UID / UUID general and advanced search pages
+  3. Extended birth / death / burial place advanced search page
+  4. COHABITATION marriage type
+
+----------
+
+### ⛮ (Mitalteli) Research Tasks report - by elysch - `2.0` - `2.1` - `2.2` - `2.3` - [website](https://github.com/elysch/webtrees-mitalteli-report-researchtasks/)
+
+A module to add a Research Tasks report. When you are researching for your genealogical tree, sometimes you are following a line of information and find other lines of information that you don't want to follow right away. There has always been an option to add Research Tasks in families and individuals. Particularly, I think the current box about them is not very helpful since there is no way to search, filter or categorize them. Using this new module, you can add filters by date, user, word, etc. If you always use some particular words in your research tasks, for different classifications, it becomes easy to find what you want.
+
+----------
+
+### ⛮ (Mitalteli) Show XREF and UID identifier strings - by elysch - `2.0` - `2.1` - `2.2` - `2.3` - [website](https://github.com/elysch/webtrees-mitalteli-show-xref/)
+
+A module to show the XREF and UID identifier strings. It adds a sidebar in the individual page with the current individual, all his/her families and families individuals with their identifier strings.
 
 ----------
 
@@ -594,12 +602,6 @@ This module presents the structure of a repository and its sources in a hierarch
 
 ----------
 
-### Research Tasks report - by elysch - `2.0` - `2.1` - `2.2` - [website](https://github.com/elysch/webtrees-mitalteli-report-researchtasks/)
-
-A module to add a Research Tasks report. When you are researching for your genealogical tree, sometimes you are following a line of information and find other lines of information that you don't want to follow right away. There has always been an option to add Research Tasks in families and individuals. Particularly, I think the current box about them is not very helpful since there is no way to search, filter or categorize them. Using this new module, you can add filters by date, user, word, etc. If you always use some particular words in your research tasks, for different classifications, it becomes easy to find what you want.
-
-----------
-
 ### Rural Theme - by jon48 - `1.7` - `2.2` - [website](https://github.com/jon48/webtrees-theme-rural) - [demo](https://genea.jaubart.com/wt)
 
 The Rural theme is mainly based on brown tones, as a tribute to the earth our ancestors used to cultivate, with some green, color of nature. A companion of webtrees for over a decade now, its characteric layout is still organised around the main genealogical content being wrapped within a responsive white panel on a brown background.
@@ -611,12 +613,6 @@ The header image can be customised, by adding a personal image `header.png` in t
 ### Sammlungen - by Thomas Bugge - `2.2` - [website](https://github.com/thobgg/webtrees-sammlungen)
 
 Photo and document collections inside webtrees, including archive files that are not GEDCOM media objects. Gallery and lightbox with an EXIF/XMP editor that writes metadata back into the image files and keeps it in sync with the person links in the tree.
-
-----------
-
-### Show XREF and UID identifier strings - by elysch - `2.0` - `2.1` - `2.2` - [website](https://github.com/elysch/webtrees-mitalteli-show-xref/)
-
-A module to show the XREF and UID identifier strings. It adds a sidebar in the individual page with the current individual, all his/her families and families individuals with their identifier strings.
 
 ----------
 
